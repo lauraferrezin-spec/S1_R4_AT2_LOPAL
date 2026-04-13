@@ -1,12 +1,10 @@
-let altura
-altura = Number(prompt("Informe sua altura em metros:"))
+let senha1 = (prompt("digite sua senha"))
+let senha2 = (prompt("confirme sua senha"))
 
-if (altura >= 1.40) {
-    
-    alert("pode entrar no brinquedo");
-    console.log("Acesso permitido.");
-} else {
-    
-    alert("não poderá, altura insuficiente.");
-    console.log("Acesso negado.");
+  if(senha1 = senha2) {
+  alert ('acesso permitido')
+ 
+}
+else{
+    alert('senha incorreta')
 }
