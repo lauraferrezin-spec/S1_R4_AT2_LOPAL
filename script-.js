@@ -1,20 +1,12 @@
-let valorCompra
-valorCompra = Number(prompt("Digite o valor da compra:"));
+let altura
+altura = Number(prompt("Informe sua altura em metros:"))
 
-if (valorCompra >= 150) {
-  
-    let desconto = valorCompra * 0.02;
-    let novoTotal = valorCompra - desconto;
-
-    alert("Desconto aplicado: R$ " + desconto.toFixed(2));
-    alert("Novo valor total com desconto: R$ " + novoTotal.toFixed(2));
+if (altura >= 1.40) {
+    
+    alert("pode entrar no brinquedo");
+    console.log("Acesso permitido.");
 } else {
     
-    let cashback = valorCompra * 0.02;
-
-alert("Valor total: R$ " + valorCompra.toFixed(2));
-    alert("Você ganhou um cashback de: R$ " + cashback.toFixed(2));
-
+    alert("não poderá, altura insuficiente.");
+    console.log("Acesso negado.");
 }
-
-

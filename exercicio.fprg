@@ -1,29 +1,26 @@
 <?xml version="1.0"?>
 <flowgorithm fileversion="4.2">
     <attributes>
-        <attribute name="name" value="atividade 1"/>
+        <attribute name="name" value="atividade 3"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 10:16:26 "/>
-        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODM1OzIwMjYtMDQtMTM7IjA4OjE3OjAyICI7MjQxMg=="/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM1OzIwMjYtMDQtMTM7IjEwOjE2OjI0ICI7MTtJMUhTQTtFQ0ZQNTEyTjEyNjI4MzU7MjAyNi0wNC0xMzsiMDg6MzM6MTQgIjthdGl2aWRhZGUgMi5mcHJnOzY1NDU="/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM1OzIwMjYtMDQtMTM7IjEwOjE2OjI2ICI7MjsyNTE5"/>
+        <attribute name="saved" value="2026-04-13 10:51:41 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODM1OzIwMjYtMDQtMTM7IjA5OjEwOjQ3ICI7MjQxNQ=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM1OzIwMjYtMDQtMTM7IjEwOjUxOjQxICI7MzsyNTE2"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="valorCompra, desconto, cashback, total" type="Real" array="False" size=""/>
-            <output expression="&quot;Digite o valor da compra&quot;" newline="True"/>
-            <input variable="valorCompra"/>
-            <if expression="valorCompra &gt;= 150">
+            <declare name="altura" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite a altura em metros&quot;" newline="True"/>
+            <input variable="altura"/>
+            <if expression="altura &gt;= 1.40">
                 <then>
-                    <assign variable="desconto" expression="valorCompra * 0.02"/>
-                    <assign variable="total" expression="valorCompra - desconto"/>
-                    <output expression="&quot;O desconto foi de: R$ &quot; &amp; desconto &amp; &quot;Valor final: R$&quot; &amp; total" newline="True"/>
+                    <output expression="&quot;pode entrar no brinquedo&quot;" newline="True"/>
                 </then>
                 <else>
-                    <assign variable="cashback" expression="valorCompra * 0.02"/>
-                    <output expression="&quot;Valor total: R$ &quot; &amp; valorCompra &amp; &quot; Voc&#234; ganhou de cashback: R$ &quot; &amp; cashback" newline="True"/>                </else>
+                    <output expression="&quot;n&#227;o poder&#225;, altura insuficiente&quot;" newline="True"/>
+                </else>
             </if>
         </body>
     </function>
